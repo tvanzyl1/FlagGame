@@ -92,7 +92,7 @@ function question() {
       const disabled = state.selected !== null ? "disabled" : "";
       const klass = `${selected ? (choice.code === country.code ? "picked correct" : "picked incorrect") : ""} ${isRight ? "correct-answer" : ""}`;
       return countryToFlag
-        ? `<button class="choice-button flag-choice ${klass}" data-choice="${choice.code}" ${disabled} aria-label="${escapeHtml(choice.name)} flag">${flag(choice, "choice-flag", "") }<span>${escapeHtml(choice.name)}</span></button>`
+        ? `<button class="choice-button flag-choice ${klass}" data-choice="${choice.code}" ${disabled} aria-label="${escapeHtml(choice.name)} flag">${flag(choice, "choice-flag", "")}</button>`
         : `<button class="choice-button ${klass}" data-choice="${choice.code}" ${disabled}><span class="choice-index">${String.fromCharCode(65 + item.choices.indexOf(choice))}</span><span>${escapeHtml(choice.name)}</span><span class="choice-mark">${isRight ? "✓" : selected ? "×" : "↗"}</span></button>`;
     }).join("")}</div>${feedback}${state.selected !== null ? `<button class="next-button" id="next">${state.index === state.round.length - 1 ? "SEE YOUR SCORE" : "NEXT FLAG"}<span>→</span></button>` : ""}`;
   }
