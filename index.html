@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#100b1d" />
+    <meta name="description" content="A neon-soaked flag flashcard game. How well do you know the world?" />
+    <title>FLAG//FRENZY — World Flag Arcade</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Flag Frenzy home"><span class="wordmark-icon">✳</span> FLAG<span class="pink">//</span>FRENZY</a>
+        <div class="topbar-note"><span class="live-dot"></span> WORLDWIDE MODE</div>
+      </header>
+      <main id="app" tabindex="-1" aria-live="polite"></main>
+      <footer><span>NO TIME LIMIT · JUST YOU & THE WORLD</span><span class="footer-mark">FF—001</span></footer>
+    </div>
+    <div id="announcer" class="sr-only" aria-live="assertive" aria-atomic="true"></div>
+  </body>
+</html>
