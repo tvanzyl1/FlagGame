@@ -1,5 +1,5 @@
-import { COUNTRIES } from "./countries.js";
-import { MODES, makeRound, score, shuffled } from "./game.js";
+import { COUNTRIES } from "./countries.js?v=__ASSET_VERSION__";
+import { MODES, makeRound, score, shuffled } from "./game.js?v=__ASSET_VERSION__";
 
 const app = document.querySelector("#app");
 const announcer = document.querySelector("#announcer");

@@ -32,4 +32,6 @@ Country names are derived from the browser's built-in English `Intl.DisplayNames
 2. In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
 3. Push to the `main` branch. The workflow in `.github/workflows/deploy.yml` publishes the static repository contents.
 
+The deploy workflow adds the commit SHA as a query-string version to the CSS, JavaScript entry point, and its module imports. This gives every deployment fresh asset URLs so mobile browsers do not keep using cached code after a release.
+
 All in-repository asset URLs are relative, so the game works from either a user site or a project site URL.
